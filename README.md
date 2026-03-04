@@ -15,8 +15,7 @@ Users can:
 ![Focus Flow Screenshot](./website_images/focus_flow.png)
 
 ---
-
-![Focus Flow Demo Video](./website_images/VideoProject.mp4)
+<video src="./website_images/VideoProject.mp4" autoplay loop muted playsinline width="600"></video>
 
 ---
 
@@ -147,5 +146,5 @@ Structured Task Output
 
 ## 👩‍💻 Author
 
-Sajida Begum
+Sajida Begum |
 Software Developer | Full Stack | AI-integrated applications
