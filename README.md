@@ -15,7 +15,13 @@ Users can:
 ![Focus Flow Screenshot](./website_images/focus_flow.png)
 
 ---
-<video src="./website_images/VideoProject.mp4" autoplay loop muted playsinline width="600"></video>
+
+## 🎬 Demo Video
+
+<video width="800" controls>
+  <source src="./website_images/VideoProject.mp4" type="video/mp4">
+  Your browser does not support HTML5 video.
+</video>
 
 ---
 
