@@ -1,0 +1,133 @@
+/* =========================
+   THEME VARIABLES
+========================= */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Fredoka:wght@400;500;600&display=swap');
+
+:root {
+    --font-size: 16px;
+
+    --background: #f5ebe0;
+    --foreground: #3d2817;
+
+    --card: #fdf8f3;
+    --card-foreground: #3d2817;
+
+    --primary: #d4763c;
+    --primary-foreground: #fdf8f3;
+
+    --secondary: #8b6f47;
+    --secondary-foreground: #fdf8f3;
+
+    --muted: #e5d5c5;
+    --muted-foreground: #6b5444;
+
+    --accent: #e89b6f;
+    --accent-foreground: #3d2817;
+
+    --destructive: #c75146;
+    --destructive-foreground: #fdf8f3;
+
+    --border: #c9a882;
+
+    --input-background: #fdf8f3;
+
+    --ring: #d4763c;
+
+    --radius: 1rem;
+}
+
+/* =========================
+   DARK MODE
+========================= */
+
+.dark {
+    --background: #1f1f1f;
+    --foreground: #ffffff;
+
+    --card: #1f1f1f;
+    --card-foreground: #ffffff;
+
+    --primary: #ffffff;
+    --primary-foreground: #333333;
+
+    --secondary: #444444;
+    --secondary-foreground: #ffffff;
+
+    --muted: #444444;
+    --muted-foreground: #bbbbbb;
+
+    --accent: #444444;
+    --accent-foreground: #ffffff;
+
+    --destructive: #b91c1c;
+    --destructive-foreground: #ffffff;
+
+    --border: #444444;
+    --ring: #666666;
+}
+
+/* =========================
+   GLOBAL RESET / BASE
+========================= */
+
+* {
+    box-sizing: border-box;
+    border-color: var(--border);
+    outline-color: var(--ring);
+}
+
+html {
+    font-size: var(--font-size);
+}
+
+body {
+    margin: 0;
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* =========================
+   TYPOGRAPHY
+========================= */
+
+h1 {
+    font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+h2 {
+    font-size: 1.25rem;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+h3 {
+    font-size: 1.125rem;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+h4 {
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+label,
+button {
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+input {
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    background-color: var(--input-background);
+    border: 1px solid var(--border);
+    padding: 0.5rem;
+    border-radius: var(--radius);
+}

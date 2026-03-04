@@ -1,0 +1,338 @@
+/* ========================================
+   RETRO GAMING THEME - CSS VARIABLES
+   Easy to customize color palette
+   ======================================== */
+
+:root {
+    /* Main Colors */
+    --retro-cream: #f5ebe0;
+    --retro-brown: #8b6f47;
+    --retro-dark-brown: #3d2817;
+    --retro-orange: #d4763c;
+    --retro-light-orange: #e89b6f;
+    --retro-tan: #c9a882;
+    --retro-light: #fdf8f3;
+    --retro-muted: #e5d5c5;
+    --retro-red: #c75146;
+
+    /* Shadows & Effects */
+    --retro-shadow: 0 4px 8px rgba(61, 40, 23, 0.15);
+    --retro-shadow-hover: 0 6px 12px rgba(61, 40, 23, 0.2);
+    --retro-shadow-inset: inset 0 2px 4px rgba(61, 40, 23, 0.1);
+
+    /* Border Styles */
+    --retro-border: 3px solid var(--retro-tan);
+    --retro-border-thick: 4px solid var(--retro-brown);
+
+    /* Rounded Corners */
+    --retro-radius: 16px;
+    --retro-radius-lg: 24px;
+    --retro-radius-sm: 8px;
+}
+
+/* ========================================
+   ARCADE THEME COMPONENTS
+   ======================================== */
+
+.arcade-title {
+    font-size: 2.5rem;
+    color: var(--retro-dark-brown);
+    text-shadow:
+        2px 2px 0px var(--retro-orange),
+        4px 4px 0px var(--retro-tan);
+    font-family: 'Press Start 2P', cursive;
+    letter-spacing: 2px;
+}
+
+.arcade-subtitle {
+    font-family: 'Fredoka', sans-serif;
+    color: var(--retro-brown);
+    font-weight: 500;
+}
+
+/* Panel/Card Styles */
+.arcade-panel {
+    background: var(--retro-light);
+    border: var(--retro-border);
+    border-radius: var(--retro-radius);
+    box-shadow: var(--retro-shadow);
+    position: relative;
+    overflow: hidden;
+}
+
+.arcade-panel::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 8px;
+    background: linear-gradient(90deg,
+            var(--retro-orange) 0%,
+            var(--retro-light-orange) 50%,
+            var(--retro-orange) 100%);
+    border-radius: var(--retro-radius) var(--retro-radius) 0 0;
+}
+
+.arcade-panel-dark {
+    background: var(--retro-brown);
+    border: var(--retro-border-thick);
+    border-radius: var(--retro-radius-lg);
+    box-shadow: var(--retro-shadow-hover);
+    padding: 1.5rem;
+}
+
+/* Button Styles */
+.arcade-button {
+    background: var(--retro-orange);
+    color: var(--retro-light);
+    border: 3px solid var(--retro-brown);
+    border-radius: var(--retro-radius-sm);
+    box-shadow:
+        0 4px 0px var(--retro-brown),
+        var(--retro-shadow);
+    text-transform: uppercase;
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-size: 0.875rem;
+    letter-spacing: 0.5px;
+}
+
+.arcade-button:hover:not(:disabled) {
+    transform: translateY(2px);
+    box-shadow:
+        0 2px 0px var(--retro-brown),
+        var(--retro-shadow);
+    background: var(--retro-light-orange);
+}
+
+.arcade-button:active:not(:disabled) {
+    transform: translateY(4px);
+    box-shadow: none;
+}
+
+.arcade-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.arcade-button-secondary {
+    background: var(--retro-brown);
+    color: var(--retro-light);
+    border: 3px solid var(--retro-dark-brown);
+    border-radius: var(--retro-radius-sm);
+    box-shadow:
+        0 4px 0px var(--retro-dark-brown),
+        var(--retro-shadow);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 600;
+}
+
+.arcade-button-secondary:hover {
+    transform: translateY(2px);
+    box-shadow:
+        0 2px 0px var(--retro-dark-brown),
+        var(--retro-shadow);
+    background: #9d8157;
+}
+
+.arcade-button-danger {
+    background: var(--retro-red);
+    color: var(--retro-light);
+    border: 2px solid var(--retro-dark-brown);
+    border-radius: var(--retro-radius-sm);
+    box-shadow:
+        0 2px 0px rgba(61, 40, 23, 0.3),
+        var(--retro-shadow);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.arcade-button-danger:hover {
+    transform: scale(1.05);
+    box-shadow: var(--retro-shadow-hover);
+    background: #d66459;
+}
+
+/* Input Styles */
+.arcade-input {
+    font-family: 'Fredoka', sans-serif;
+    caret-color: var(--retro-orange);
+    border-radius: var(--retro-radius-sm);
+}
+
+.arcade-input::placeholder {
+    color: var(--retro-muted);
+    opacity: 0.7;
+}
+
+.arcade-input:focus {
+    box-shadow: 0 0 0 3px rgba(212, 118, 60, 0.2);
+}
+
+/* Decorative Elements */
+.arcade-scanline {
+    height: 3px;
+    background: linear-gradient(90deg,
+            transparent 0%,
+            var(--retro-orange) 25%,
+            var(--retro-light-orange) 50%,
+            var(--retro-orange) 75%,
+            transparent 100%);
+    border-radius: 2px;
+}
+
+.arcade-pixel-dot {
+    width: 10px;
+    height: 10px;
+    background: var(--retro-orange);
+    border-radius: 50%;
+    box-shadow: 0 0 8px rgba(212, 118, 60, 0.4);
+    animation: pulse 2s infinite;
+}
+
+.arcade-badge {
+    background: var(--retro-orange);
+    color: var(--retro-light);
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--retro-radius-sm);
+    font-family: 'Press Start 2P', cursive;
+    font-size: 0.6rem;
+    border: 2px solid var(--retro-brown);
+    box-shadow: var(--retro-shadow);
+}
+
+/* Scrollbar Styles */
+.arcade-scrollbar::-webkit-scrollbar {
+    width: 14px;
+}
+
+.arcade-scrollbar::-webkit-scrollbar-track {
+    background: var(--retro-muted);
+    border-radius: var(--retro-radius-sm);
+    border: 2px solid var(--retro-tan);
+}
+
+.arcade-scrollbar::-webkit-scrollbar-thumb {
+    background: var(--retro-brown);
+    border-radius: var(--retro-radius-sm);
+    border: 2px solid var(--retro-tan);
+    box-shadow: var(--retro-shadow-inset);
+}
+
+.arcade-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: var(--retro-orange);
+}
+
+/* Animations */
+.arcade-blink {
+    animation: blink 1.5s infinite;
+}
+
+.arcade-float {
+    animation: float 3s ease-in-out infinite;
+}
+
+/* Header Decoration */
+.arcade-header-decoration {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    border-bottom: 3px solid var(--retro-tan);
+    margin-bottom: 1rem;
+}
+
+/* Task Card Specific */
+.arcade-task-card {
+    background: var(--retro-light);
+    border: 2px solid var(--retro-tan);
+    border-radius: var(--retro-radius-sm);
+    box-shadow: var(--retro-shadow);
+    transition: all 0.3s ease;
+}
+
+.arcade-task-card:hover {
+    transform: translateX(4px);
+    box-shadow: var(--retro-shadow-hover);
+    border-color: var(--retro-orange);
+}
+
+/* Stats Display */
+.arcade-stat {
+    background: linear-gradient(135deg, var(--retro-orange) 0%, var(--retro-light-orange) 100%);
+    color: var(--retro-light);
+    border-radius: var(--retro-radius-sm);
+    padding: 1rem;
+    border: 2px solid var(--retro-brown);
+    box-shadow: var(--retro-shadow);
+}
+
+/* Keyframe Animations */
+@keyframes pulse {
+
+    0%,
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 0.6;
+        transform: scale(0.9);
+    }
+}
+
+@keyframes blink {
+
+    0%,
+    49%,
+    100% {
+        opacity: 1;
+    }
+
+    50%,
+    99% {
+        opacity: 0.3;
+    }
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* ========================================
+   UTILITY CLASSES
+   ======================================== */
+
+.retro-text-primary {
+    color: var(--retro-dark-brown);
+    font-family: 'Fredoka', sans-serif;
+}
+
+.retro-text-accent {
+    color: var(--retro-orange);
+    font-family: 'Fredoka', sans-serif;
+}
+
+.retro-text-muted {
+    color: var(--retro-brown);
+    font-family: 'Fredoka', sans-serif;
+}
+
+.retro-bg-pattern {
+    background-image:
+        radial-gradient(circle at 20% 30%, rgba(212, 118, 60, 0.05) 0%, transparent 50%),
+        radial-gradient(circle at 80% 70%, rgba(139, 111, 71, 0.05) 0%, transparent 50%);
+}

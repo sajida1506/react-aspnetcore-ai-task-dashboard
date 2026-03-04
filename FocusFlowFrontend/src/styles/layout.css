@@ -1,0 +1,226 @@
+/* Page wrapper */
+.page-wrapper {
+    min-height: 100vh;
+    padding: 1rem;
+}
+
+@media (min-width: 768px) {
+    .page-wrapper {
+        padding: 2rem;
+    }
+}
+
+/* Container */
+.page-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+/* Header panel wrapper */
+.header-panel {
+    display: inline-block;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+/* Icon row */
+.header-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Icon sizing */
+.header-icon {
+    width: 2rem;
+    height: 2rem;
+    color: var(--retro-orange);
+}
+
+/* Scanline */
+.scanline-wrapper {
+    width: 24rem;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+/* Subtitle */
+.subtitle {
+    font-size: 1.125rem;
+    margin-top: 1rem;
+}
+
+/* =========================
+   MAIN GRID
+========================= */
+
+.main-grid {
+    display: grid;
+    gap: 1.5rem;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+@media (min-width: 1024px) {
+    .main-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* =========================
+   SPACING HELPERS
+========================= */
+
+.section-spacing {
+    margin-bottom: 1.5rem;
+}
+
+.panel-padding {
+    padding: 1.5rem;
+}
+
+/* .panel-padding-top {
+    padding-top: 2rem;
+} */
+
+.panel-padding-small-top {
+    padding-top: 1rem;
+}
+
+/* =========================
+   FLEX HELPERS
+========================= */
+
+.row-between {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 0.75rem;
+}
+
+.row-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.row-gap {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.flex-grow {
+    flex: 1;
+}
+
+.no-shrink {
+    flex-shrink: 0;
+}
+
+/* =========================
+   TEXT UTILITIES
+========================= */
+
+.text-center {
+    text-align: center;
+}
+
+.text-small {
+    font-size: 0.875rem;
+}
+
+.text-xs {
+    font-size: 0.7rem;
+}
+
+.text-large {
+    font-size: 1.125rem;
+}
+
+.text-xxl {
+    font-size: 1.5rem;
+}
+
+.leading-relaxed {
+    line-height: 1.6;
+}
+
+/* =========================
+   TEXTAREA
+========================= */
+
+.brain-textarea-large {
+    width: 100%;
+    height: 16rem;
+    padding: 1rem;
+    resize: none;
+    background: var(--retro-light);
+    border: 2px solid var(--retro-tan);
+    border-radius: var(--retro-radius-sm);
+    font-family: 'Fredoka', sans-serif;
+}
+
+.brain-textarea-large:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(212, 118, 60, 0.2);
+}
+
+/* =========================
+   SCROLL AREA
+========================= */
+
+.scroll-area {
+    max-height: 24rem;
+    overflow-y: auto;
+    padding-right: 0.5rem;
+}
+
+/* =========================
+   ICON SIZES
+========================= */
+
+.icon-md {
+    width: 1.25rem;
+    height: 1.25rem;
+}
+
+.icon-sm {
+    width: 1rem;
+    height: 1rem;
+}
+
+/* Task Card Container */
+.arcade-task-card {
+    padding: 16px;
+    margin-bottom: 12px;
+}
+
+/* Task Text */
+.taskcard-text {
+    margin-bottom: 12px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--retro-primary);
+    font-family: 'Fredoka', sans-serif;
+}
+
+/* Button Layout */
+.taskcard-button {
+    width: 100%;
+    padding: 8px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+/* Icon size */
+.taskcard-icon {
+    width: 16px;
+    height: 16px;
+}
