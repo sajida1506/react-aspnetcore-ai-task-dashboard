@@ -18,10 +18,7 @@ Users can:
 
 ## 🎬 Demo Video
 
-<video width="800" controls>
-  <source src="./website_images/VideoProject.mp4" type="video/mp4">
-  Your browser does not support HTML5 video.
-</video>
+https://github.com/user-attachments/assets/1db810a0-9473-4cd2-bbb4-0f6671a41848
 
 ---
 
@@ -47,6 +44,7 @@ This makes the system:
 - React (Vite)
 - Component-based architecture
 - REST API integration
+
 
 ### Backend
 - ASP.NET Core Web API
